@@ -47,6 +47,7 @@ enum class VulkanResourceType : uint8_t {
     VERTEX_BUFFER,
     VERTEX_BUFFER_INFO,
     DESCRIPTOR_SET,
+    PIPELINE,
 
     // Below are resources that are managed manually (i.e. not ref counted).
     FENCE,
